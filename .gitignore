@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset & Trained Model Weights (Too large for Git)
+data/
+models/*.pth
+models/*.pkl
+
+# VS Code settings
+.vscode/
+.DS_Store
